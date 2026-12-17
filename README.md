@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Esraa Ashraf</h1>
 
-<h3 align="center">Junior Data Engineer | Python | SQL | ETL | Data Warehousing</h3>
+<h3 align="center">Big Data Engineer | Python | SQL | ETL | Data Warehousing</h3>
 
 ---
 
@@ -105,7 +105,11 @@ AI-powered Driver Monitoring System using YOLOv8 and OpenCV for real-time driver
 
 ## 💡 Core Skills
 
-### 📊 Data Engineering
+### 📊Big Data Engineering
+- Hadoop
+- Flume
+- Flink
+- Hive
 - SQL
 - ETL
 - Data Warehousing
@@ -113,7 +117,8 @@ AI-powered Driver Monitoring System using YOLOv8 and OpenCV for real-time driver
 - Star Schema
 - Medallion Architecture
 - Data Quality
-- PySpark
+- Spark
+- Airflow
 
 ### 🐍 Programming
 - Python
